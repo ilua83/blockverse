@@ -1,0 +1,34 @@
+# Зависимости
+node_modules/
+
+# Результаты сборки
+dist/
+build/
+out/
+release/
+*.obj
+*.pdb
+*.ilk
+
+# Сгенерированные тестовые миры (не храним в репозитории)
+output/
+generated-worlds/
+
+# Логи
+*.log
+npm-debug.log*
+
+# Секреты и локальные настройки (API ключи и т.п.)
+.env
+.env.*
+!.env.example
+
+# Служебные файлы Windows и macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Настройки редакторов
+.idea/
+.vscode/*
+!.vscode/extensions.json
