@@ -1,0 +1,19 @@
+{
+  "name": "blockverse",
+  "version": "0.1.0",
+  "private": true,
+  "description": "BLOCKVERSE GLOBAL — платформа для создания миров Minecraft",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "generate": "node --disable-warning=ExperimentalWarning generator/src/cli.ts",
+    "test": "node --disable-warning=ExperimentalWarning --test generator/test/generator.test.ts",
+    "check": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  }
+}
